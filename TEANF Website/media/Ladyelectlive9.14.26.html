@@ -6,6 +6,42 @@
     <title>Lady Elect September 14th, 2026 | TEANF Archive</title>
 
     <link rel="stylesheet" href="../css/style.css">
+
+    <style>
+        .download-gate {
+            margin-top: 50px;
+        }
+
+        .download-gate input,
+        .download-gate button {
+            font-family: monospace;
+            font-size: 0.8rem;
+            letter-spacing: 0.06em;
+            padding: 10px 12px;
+            border: 1px solid rgba(16, 22, 29, 0.35);
+            background: transparent;
+            color: #10161d;
+        }
+
+        .download-gate input {
+            width: min(260px, 100%);
+            box-sizing: border-box;
+            margin-right: 8px;
+        }
+
+        .download-gate button {
+            cursor: pointer;
+        }
+
+        .download-gate button:hover {
+            opacity: 0.55;
+        }
+
+        #download-message {
+            min-height: 1.7em;
+            margin-top: 16px;
+        }
+    </style>
 </head>
 
 <body>
@@ -23,7 +59,7 @@
 
         <h2>Watch</h2>
 
-        <a href="https://youtu.be/B47YXbIZgG8?si=L2Tz6BDqUxT_xJWI" target="_blank">
+        <a href="https://youtu.be/B47YXbIZgG8?si=L2Tz6BDqUxT_xJWI" target="_blank" rel="noopener noreferrer">
             <img
                 src="https://i.ytimg.com/vi/B47YXbIZgG8/maxresdefault.jpg"
                 alt="Lady Elect September 14th, 2026"
@@ -32,7 +68,7 @@
         </a>
 
         <p class="meta2">
-            <a href="https://youtu.be/B47YXbIZgG8?si=L2Tz6BDqUxT_xJWI" target="_blank">
+            <a href="https://youtu.be/B47YXbIZgG8?si=L2Tz6BDqUxT_xJWI" target="_blank" rel="noopener noreferrer">
                 Watch on YouTube ↗
             </a>
         </p>
@@ -89,16 +125,42 @@
         <h2>Lady Elect Links</h2>
 
         <p class="meta2">
-            <a href="https://ladyelects.bandcamp.com/" target="_blank">
+            <a href="https://ladyelects.bandcamp.com/" target="_blank" rel="noopener noreferrer">
                 Bandcamp ↗
             </a>
         </p>
 
         <p class="meta2">
-            <a href="https://www.instagram.com/_ladyelect/" target="_blank">
+            <a href="https://www.instagram.com/_ladyelect/" target="_blank" rel="noopener noreferrer">
                 Instagram ↗
             </a>
         </p>
+
+    </section>
+
+    <section class="record-details download-gate">
+
+        <h2>Cassette Download</h2>
+
+        <p class="meta2">
+            Enter the password to download the Lady Elect live session.
+        </p>
+
+        <form id="download-form">
+            <input
+                type="password"
+                id="download-password"
+                placeholder="Password"
+                aria-label="Download password"
+                required
+            >
+
+            <button type="submit">
+                Unlock Download
+            </button>
+        </form>
+
+        <p class="meta2" id="download-message" aria-live="polite"></p>
 
     </section>
 
@@ -116,6 +178,31 @@
     </footer>
 
 </main>
+
+<script>
+    const form = document.getElementById("download-form");
+    const passwordInput = document.getElementById("download-password");
+    const message = document.getElementById("download-message");
+
+    const downloadPassword = "14D5-31EC7";
+    const downloadUrl = "https://drive.google.com/uc?export=download&id=1W2NtnutuVK4HZMq8wBh11eV0Ix15xH6M";
+
+    form.addEventListener("submit", function (event) {
+        event.preventDefault();
+
+        if (passwordInput.value === downloadPassword) {
+            message.innerHTML = `
+                <a href="${downloadUrl}">
+                    Download Lady Elect — September 14th, 2026 MP3 ↗
+                </a>
+            `;
+        } else {
+            message.textContent = "Incorrect password.";
+            passwordInput.value = "";
+            passwordInput.focus();
+        }
+    });
+</script>
 
 </body>
 </html>
