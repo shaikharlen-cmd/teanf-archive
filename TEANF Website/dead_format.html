@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dead Format | TEANF Archive</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<style>
+    .show-link {
+        position: relative;
+    }
+
+    .show-link::after {
+        content: attr(data-location);
+        position: absolute;
+        left: calc(100% + 18px);
+        top: 50%;
+        z-index: 2;
+        width: max-content;
+        max-width: 70vw;
+        color: var(--muted);
+        font-family: monospace;
+        font-size: 0.7rem;
+        letter-spacing: 0.08em;
+        opacity: 0;
+        pointer-events: none;
+        transform: translate(6px, -50%);
+        transition: opacity 0.2s ease, transform 0.2s ease;
+    }
+
+    .show-link:hover::after,
+    .show-link:focus-visible::after {
+        opacity: 1;
+        transform: translate(0, -50%);
+    }
+
+    @media (max-width: 800px) {
+        .show-link::after {
+            left: 0;
+            top: calc(100% + 6px);
+            transform: translateY(4px);
+    }
+
+        .show-link:hover::after,
+        .show-link:focus-visible::after {
+            transform: translateY(0);
+    }
+}
+</style>
+<body>
+<main>
+
+    <h1>Dead Format</h1>
+
+    <section class="year">
+        <h2 class="section-header">Past Shows</h2>
+
+        <div class="catalog-group">
+
+            <article class="entry">
+                <p class="meta arch-accent">
+                    11.07.2026 [DF]
+                    <span class="catalog-date">TEANF-DF-003</span>
+                </p>
+
+                <a href="pages/dead-format-003.html"
+                class="entry-title show-link"
+                data-location="8976 Tampa Ave, Northridge, CA 91324">
+                    Dead Format 003
+                </a>
+            </article>
+
+            <article class="entry">
+                <p class="meta arch-accent">
+                    10.23.2026 [DF]
+                    <span class="catalog-date">TEANF-DF-002 - </span>
+                </p>
+
+                <a href="pages/dead-format-002.html"
+                class="entry-title show-link"
+                data-location="Santa Clarita, CA 91321">
+                    Dead Format 002
+                </a>
+            </article>
+
+            <article class="entry">
+                <p class="meta arch-accent">
+                    10.10.2026 [DF]
+                    <span class="catalog-date">TEANF-DF-001</span>
+                </p>
+
+                <a href="pages/dead-format-001.html"
+                class="entry-title show-link"
+                data-location="22807 Saticoy St., West Hills, CA 91304">
+                    Dead Format 001
+                </a>
+            </article>
+
+        </div>
+    </section>
+
+    <p class="back-link">
+        <a href="index.html">← Home</a>
+    </p>
+
+    <footer class="archive-stamp arch-accent">
+        <p>
+            TEANF ARCHIVE<br>
+            2021–PRESENT
+        </p>
+    </footer>
+
+</main>
+</body>
+</html>

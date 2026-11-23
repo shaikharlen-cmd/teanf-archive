@@ -11,6 +11,62 @@
     <link rel="stylesheet" href="https://use.typekit.net/mwt4loe.css">
 
     <style>
+        /* Homepage navigation descriptions */
+        .home-nav {
+            overflow: visible;
+        }
+
+        .home-nav a {
+            position: relative;
+            display: block;
+            width: fit-content;
+            max-width: 100%;
+        }
+
+        .home-nav .nav-description {
+            position: absolute;
+            left: calc(100% + 18px);
+            top: 50%;
+            width: max-content;
+            max-width: 260px;
+
+            opacity: 0;
+            visibility: hidden;
+            transform: translateX(-8px) translateY(-50%);
+            pointer-events: none;
+
+            color: var(--muted);
+            font-family: monospace;
+            font-size: 0.65rem;
+            font-weight: 400;
+            letter-spacing: 0.035em;
+            line-height: 1.5;
+
+            transition:
+                opacity 0.2s ease,
+                transform 0.25s ease,
+                visibility 0.25s ease;
+        }
+
+        .home-nav a:hover .nav-description,
+        .home-nav a:focus-visible .nav-description {
+            opacity: 0.75;
+            visibility: visible;
+            transform: translateX(0) translateY(-50%);
+        }
+
+        @media (max-width: 800px) {
+            .home-nav .nav-description {
+                display: none;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .home-nav .nav-description {
+                transition: none;
+            }
+        }
+        /* Homepage navigation descriptions end */
         .random-record-link {
             display: block;
         }
@@ -59,15 +115,40 @@
             <h1>TEANF Archive</h1>
 
             <p id="access-date"></p>
-            <nav>
-                <a href="archive.html">Archive</a>
-                <a href="radio.html">Radio</a>
-                <a href="releases.html">Releases</a>
-                <a href="catalog.html">Catalog</a>
-                <a href="media.html">Media</a>
-                <a href="https://partiful.com/e/WFspX8THARZ7NkRDLda7?">Oct. 23rd RSVP</a>
-                <a href="about.html">About</a>
-            </nav>
+            <nav class="home-nav">
+    <a href="archive.html">
+        Archive
+        <span class="nav-description">Preserved materials &amp; Records</span>
+    </a>
+    <a href="media.html">
+        Visual Media
+        <span class="nav-description">Photo, Video, &amp; Publications</span>
+    </a>
+    <a href="releases.html">
+        Music Releases
+        <span class="nav-description">Recorded works &amp; Editions</span>
+    </a>
+    <a href="https://square.link/u/xeyt7JoT">
+        12.13 Ticket Link
+        <span class="nav-description">Square Payment Portal</span>
+    </a>
+    <a href="dead_format.html">
+        Dead Format
+        <span class="nav-description">Show Series</span>
+    </a>
+    <a href="catalog.html">
+        Catalog
+        <span class="nav-description">Index of TEANF materials</span>
+    </a>
+    <a href="radio.html">
+        Radio
+        <span class="nav-description">Broadcasts &amp; Transmissions</span>
+    </a>
+    <a href="about.html">
+        About
+        <span class="nav-description">Project Notes &amp; Contact</span>
+    </a>
+</nav>
 
             <footer>
                 <p>
@@ -76,7 +157,7 @@
                 </p>
 
                 <p class="metadata rec-accent">
-                    beta 0.1.5 Established 2021.
+                    beta 0.1.6 Established 2021.
                 </p>
             </footer>
         </div>

@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dead Format 001 | TEANF Archive</title>
+    <link rel="stylesheet" href="../css/style.css">
+
+    <style>
+        .show-details {
+            line-height: 1.8;
+            margin-bottom: 50px;
+        }
+
+        .show-details p {
+            margin: 8px 0;
+        }
+
+        .show-gallery {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 32px 20px;
+            margin-top: 24px;
+        }
+
+        .show-scan {
+            margin: 0;
+        }
+
+        .show-scan img {
+            display: block;
+            width: 100%;
+            height: auto;
+        }
+
+        .show-scan a:hover img {
+            opacity: 0.85;
+        }
+
+        .show-scan figcaption {
+            margin-top: 8px;
+            color: var(--muted);
+            font-family: monospace;
+            font-size: 0.7rem;
+            letter-spacing: 0.06em;
+        }
+
+        .zine-scan {
+            grid-column: 1 / -1;
+            max-width: 560px;
+        }
+
+        @media (max-width: 600px) {
+            .show-gallery {
+                grid-template-columns: 1fr;
+            }
+
+            .zine-scan {
+                grid-column: auto;
+            }
+        }
+            .show-info {
+                display: grid;
+                grid-template-columns: minmax(180px, 0.8fr) minmax(260px, 1.2fr);
+                gap: 40px;
+                margin: 28px 0 50px;
+                padding: 20px 0;
+                border-top: 1px solid rgba(23, 26, 34, 0.2);
+                border-bottom: 1px solid rgba(23, 26, 34, 0.2);
+    }
+            .show-facts {
+                margin: 0;
+            }
+
+            .show-fact {
+                margin-bottom: 22px;
+            }
+
+            .show-fact dt {
+                margin-bottom: 5px;
+                font-family: monospace;
+                font-size: 0.68rem;
+                letter-spacing: 0.1em;
+                text-transform: uppercase;
+                color: var(--accent-text);
+            }
+
+            .show-fact dd {
+                margin: 0;
+                line-height: 1.6;
+            }
+
+            .bill-heading {
+                margin: 0 0 8px;
+                font-size: 1.2rem;
+                font-weight: normal;
+                color: var(--teal);
+            }
+
+            .bill-note {
+                margin: 0 0 18px;
+                color: var(--muted);
+                font-size: 0.85rem;
+            }
+
+            .bill-list {
+                margin: 0;
+                padding: 0;
+                list-style: none;
+            }
+
+            .bill-list li {
+                display: flex;
+                justify-content: space-between;
+                align-items: baseline;
+                gap: 18px;
+                padding: 11px 0;
+                border-top: 1px solid rgba(23, 26, 34, 0.12);
+            }
+
+            .bill-list li:last-child {
+                border-bottom: 1px solid rgba(23, 26, 34, 0.12);
+            }
+
+            .bill-list li:nth-child(1) .bill-band { color: var(--blue); }
+            .bill-list li:nth-child(2) .bill-band { color: var(--teal); }
+            .bill-list li:nth-child(3) .bill-band { color: var(--gold); }
+            .bill-list li:nth-child(4) .bill-band { color: var(--accent-text); }
+
+            .bill-band {
+                font-size: 1rem;
+            }
+
+            .bill-instagram {
+                flex-shrink: 0;
+                font-family: monospace;
+                font-size: 0.68rem;
+                color: var(--blue);
+            }
+
+            .bill-instagram:hover {
+                color: var(--accent-text);
+            }
+
+            @media (max-width: 650px) {
+                .show-info {
+                    grid-template-columns: 1fr;
+                    gap: 18px;
+                }
+            }
+    </style>
+</head>
+
+<body>
+<main>
+
+    <h1>Dead Format 001</h1>
+
+    <section class="year">
+        <h2>Emotional Noise</h2>
+
+        <div class="show-info">
+
+            <dl class="show-facts">
+                <div class="show-fact">
+                    <dt>Date</dt>
+                    <dd>October 10, 2026</dd>
+                </div>
+
+                <div class="show-fact">
+                    <dt>Time</dt>
+                    <dd>6 p.m. Pacific</dd>
+                </div>
+
+                <div class="show-fact">
+                    <dt>Location</dt>
+                    <dd>22807 Saticoy St.<br>West Hills, CA 91304</dd>
+                </div>
+
+                <div class="show-fact">
+                    <dt>Series</dt>
+                    <dd>Dead Format · TEANF-DF-001</dd>
+                </div>
+            </dl>
+
+            <div class="show-bill">
+                <h3 class="bill-heading">Line up</h3>
+                <p class="bill-note">4 Projects</p>
+
+                <ol class="bill-list">
+                    <li>
+                        <span class="bill-band">Lady Elect</span>
+                        <a
+                            class="bill-instagram"
+                            href="https://www.instagram.com/_ladyelect_/"
+                            target="_blank"
+                            rel="noopener noreferrer">
+                            Instagram ↗
+                        </a>
+                    </li>
+                    
+                    <li>
+                        <span class="bill-band">Standingandlookingaround</span>
+                        <a
+                            class="bill-instagram"
+                            href="https://www.instagram.com/standingandlookingaround/"
+                            target="_blank"
+                            rel="noopener noreferrer">
+                            Instagram ↗
+                        </a>
+                    </li>
+
+                    <li>
+                        <span class="bill-band">Liminal</span>
+                        <a
+                            class="bill-instagram"
+                            href="https://www.instagram.com/liminal.ca/"
+                            target="_blank"
+                            rel="noopener noreferrer">
+                            Instagram ↗
+                        </a>
+                    </li>
+
+                    <li>
+                        <span class="bill-band">Trash Castle</span>
+                        <a
+                            class="bill-instagram"
+                            href="https://www.instagram.com/trashcastletrashmusic/"
+                            target="_blank"
+                            rel="noopener noreferrer">
+                            Instagram ↗
+                        </a>
+                    </li>
+                </ol>
+            </div>
+
+        </div>
+    </section>
+    <section class="year">
+        <h2>Show Materials</h2>
+
+        <div class="show-gallery">
+
+            <figure class="show-scan">
+                <a href="../assets/scans/10.10.26%20flyer.jpg" target="_blank" rel="noopener">
+                    <img
+                        src="../assets/scans/10.10.26%20flyer.jpg"
+                        alt="Dead Format show flyer for October 10, 2026">
+                </a>
+                <figcaption>Event flyer</figcaption>
+            </figure>
+
+            <figure class="show-scan">
+                <a href="../assets/scans/10.10.26%20flyer1.jpg" target="_blank" rel="noopener">
+                    <img
+                        src="../assets/scans/10.10.26%20flyer1.jpg"
+                        alt="Lady Elect Dead Format flyer">
+                </a>
+                <figcaption>Lady Elect</figcaption>
+            </figure>
+
+            <figure class="show-scan">
+                <a href="../assets/scans/10.10.26%20flyer2.jpg" target="_blank" rel="noopener">
+                    <img
+                        src="../assets/scans/10.10.26%20flyer2.jpg"
+                        alt="Liminal Dead Format flyer">
+                </a>
+                <figcaption>Liminal</figcaption>
+            </figure>
+
+            <figure class="show-scan">
+                <a href="../assets/scans/10.10.26%20flyer4.jpg" target="_blank" rel="noopener">
+                    <img
+                        src="../assets/scans/10.10.26%20flyer4.jpg"
+                        alt="Trash Castle Dead Format flyer">
+                </a>
+                <figcaption>Trash Castle</figcaption>
+            </figure>
+
+            <figure class="show-scan">
+                <a href="../assets/scans/10.10.26%20flyer3.jpg" target="_blank" rel="noopener">
+                    <img
+                        src="../assets/scans/10.10.26%20flyer3.jpg"
+                        alt="Standingandlookingaround Dead Format flyer">
+                </a>
+                <figcaption>Standingandlookingaround</figcaption>
+            </figure>
+
+            <figure class="show-scan zine-scan">
+                <a href="../assets/scans/10.10.26%20zine.jpg" target="_blank" rel="noopener">
+                    <img
+                        src="../assets/scans/10.10.26%20zine.jpg"
+                        alt="Dead Format 01 zine spread about emotional noise and the show">
+                </a>
+                <figcaption>Dead Format 01 zine</figcaption>
+            </figure>
+
+        </div>
+    </section>
+
+    <p class="back-link">
+        <a href="../dead_format.html">← Dead Format Shows</a>
+    </p>
+
+    <footer class="archive-stamp arch-accent">
+        <p>
+            TEANF ARCHIVE<br>
+            2021–PRESENT
+        </p>
+    </footer>
+
+</main>
+</body>
+</html>
