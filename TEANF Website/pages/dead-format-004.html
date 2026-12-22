@@ -1,0 +1,406 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dead Format 004 | TEANF Archive</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+
+    <style>
+        .show-gallery {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 32px 20px;
+            margin-top: 24px;
+        }
+
+        .show-scan {
+            margin: 0;
+        }
+
+        .show-scan img {
+            display: block;
+            width: 100%;
+            height: auto;
+        }
+
+        .show-scan a:hover img {
+            opacity: 0.85;
+        }
+
+        .show-scan figcaption {
+            margin-top: 8px;
+            color: var(--muted);
+            font-family: monospace;
+            font-size: 0.7rem;
+            letter-spacing: 0.06em;
+        }
+
+        .zine-scan {
+            grid-column: 1 / -1;
+            max-width: 560px;
+        }
+
+        .show-info {
+            display: grid;
+            grid-template-columns: minmax(180px, 0.8fr) minmax(260px, 1.2fr);
+            gap: 40px;
+            margin: 28px 0 50px;
+            padding: 20px 0;
+            border-top: 1px solid rgba(23, 26, 34, 0.2);
+            border-bottom: 1px solid rgba(23, 26, 34, 0.2);
+        }
+
+        .show-facts {
+            margin: 0;
+        }
+
+        .show-fact {
+            margin-bottom: 22px;
+        }
+
+        .show-fact dt {
+            margin-bottom: 5px;
+            font-family: monospace;
+            font-size: 0.68rem;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            color: var(--accent-text);
+        }
+
+        .show-fact dd {
+            margin: 0;
+            line-height: 1.6;
+        }
+
+        .bill-heading {
+            margin: 0 0 8px;
+            font-size: 1.2rem;
+            font-weight: normal;
+            color: var(--teal);
+        }
+
+        .bill-note {
+            margin: 0 0 18px;
+            color: var(--muted);
+            font-size: 0.85rem;
+        }
+
+        .bill-list {
+            margin: 0;
+            padding: 0;
+            list-style: none;
+        }
+
+        .bill-list li {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            gap: 18px;
+            padding: 11px 0;
+            border-top: 1px solid rgba(23, 26, 34, 0.12);
+        }
+
+        .bill-list li:last-child {
+            border-bottom: 1px solid rgba(23, 26, 34, 0.12);
+        }
+
+        /* Existing TEANF lineup color system */
+        .bill-list li:nth-child(1) .bill-band {
+            color: var(--blue);
+        }
+
+        .bill-list li:nth-child(2) .bill-band {
+            color: var(--teal);
+        }
+
+        .bill-list li:nth-child(3) .bill-band {
+            color: var(--gold);
+        }
+
+        .bill-list li:nth-child(4) .bill-band {
+            color: var(--accent-text);
+        }
+
+        .bill-band {
+            font-size: 1rem;
+        }
+
+        .bill-instagram {
+            flex-shrink: 0;
+            font-family: monospace;
+            font-size: 0.68rem;
+            color: var(--blue);
+        }
+
+        .bill-instagram:hover {
+            color: var(--accent-text);
+        }
+
+        .show-description {
+            max-width: 650px;
+            line-height: 1.8;
+            margin-bottom: 45px;
+        }
+
+        .release-reference {
+            margin-top: 28px;
+            padding-top: 18px;
+            border-top: 1px solid rgba(23, 26, 34, 0.15);
+        }
+
+        .release-reference p {
+            margin-bottom: 8px;
+        }
+
+        @media (max-width: 650px) {
+            .show-info {
+                grid-template-columns: 1fr;
+                gap: 18px;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .show-gallery {
+                grid-template-columns: 1fr;
+            }
+
+            .zine-scan {
+                grid-column: auto;
+            }
+        }
+    </style>
+</head>
+
+<body>
+<main>
+
+    <h1>Dead Format 004</h1>
+
+    <section class="year">
+        <h2>Show Information</h2>
+
+        <div class="show-info">
+
+            <dl class="show-facts">
+
+                <div class="show-fact">
+                    <dt>Date</dt>
+                    <dd>November 28, 2026</dd>
+                </div>
+
+                <div class="show-fact">
+                    <dt>Time</dt>
+                    <dd>6:00 p.m. Pacific</dd>
+                </div>
+
+                <div class="show-fact">
+                    <dt>Location</dt>
+                    <dd>
+                        Barclay's Coffee &amp; Tea<br>
+                        8976 Tampa Ave.<br>
+                        Northridge, CA
+                    </dd>
+                </div>
+
+                <div class="show-fact">
+                    <dt>Admission</dt>
+                    <dd>Free</dd>
+                </div>
+
+                <div class="show-fact">
+                    <dt>Series</dt>
+                    <dd>Dead Format · TEANF-DF-004</dd>
+                </div>
+
+                <div class="show-fact">
+                    <dt>Event</dt>
+                    <dd>Muscles EP Release Show</dd>
+                </div>
+
+            </dl>
+
+            <div class="show-bill">
+
+                <h3 class="bill-heading">Line up</h3>
+                <p class="bill-note">4 Projects</p>
+
+                <ol class="bill-list">
+
+                    <li>
+                        <span class="bill-band">Sightless</span>
+                        <a
+                            class="bill-instagram"
+                            href="https://www.instagram.com/ssightlessband/"
+                            target="_blank"
+                            rel="noopener noreferrer">
+                            Instagram ↗
+                        </a>
+                    </li>
+
+                    <li>
+                        <span class="bill-band">Muscles</span>
+                        <a
+                            class="bill-instagram"
+                            href="https://www.instagram.com/muscles_sfv/"
+                            target="_blank"
+                            rel="noopener noreferrer">
+                            Instagram ↗
+                        </a>
+                    </li>
+
+                    <li>
+                        <span class="bill-band">Bullpen</span>
+                        <a
+                            class="bill-instagram"
+                            href="https://www.instagram.com/bullpenband/"
+                            target="_blank"
+                            rel="noopener noreferrer">
+                            Instagram ↗
+                        </a>
+                    </li>
+
+                    <li>
+                        <span class="bill-band">Deer Pond</span>
+                        <a
+                            class="bill-instagram"
+                            href="https://www.instagram.com/deerpond_/"
+                            target="_blank"
+                            rel="noopener noreferrer">
+                            Instagram ↗
+                        </a>
+                    </li>
+
+                </ol>
+
+            </div>
+
+        </div>
+    </section>
+
+    <section class="year">
+
+        <h2>Show Notes</h2>
+
+        <div class="show-description">
+
+            <p>
+                Dead Format 004 was held as the release show
+                for Muscles' self-titled debut EP, released
+                through TEANF as TEANF-REC-013.
+            </p>
+
+            <p>
+                Deer Pond is a band from the IE.
+                Bullpen is a band from Ventura.
+                Muscles and Sightless are bands from
+                the San Fernando Valley.
+            </p>
+
+            <div class="release-reference">
+
+                <p class="metadata">
+                    RELATED RELEASE / TEANF-REC-013
+                </p>
+
+                <a href="../media/muscles-st.html">
+                    Muscles — Self-Titled EP ↗
+                </a>
+
+                <p class="meta">
+                    11.29.2026
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="year">
+
+        <h2>Show Materials</h2>
+
+        <div class="show-gallery">
+
+            <figure class="show-scan">
+                <a href="../assets/scans/11.28.26%20flyer.jpg"
+                   target="_blank" rel="noopener">
+                    <img
+                        src="../assets/scans/11.28.26%20flyer.jpg"
+                        alt="Dead Format 004 event flyer">
+                </a>
+                <figcaption>Event flyer</figcaption>
+            </figure>
+
+            <figure class="show-scan">
+                <a href="../assets/scans/11.28.26%20flyeralt.jpg"
+                   target="_blank" rel="noopener">
+                    <img
+                        src="../assets/scans/11.28.26%20flyeralt.jpg"
+                        alt="Dead Format 004 alternate flyer">
+                </a>
+                <figcaption>Alternate flyer I</figcaption>
+            </figure>
+
+            <figure class="show-scan">
+                <a href="../assets/scans/11.28.26%20flyeralt2.jpg"
+                   target="_blank" rel="noopener">
+                    <img
+                        src="../assets/scans/11.28.26%20flyeralt2.jpg"
+                        alt="Dead Format 004 alternate flyer">
+                </a>
+                <figcaption>Alternate flyer II</figcaption>
+            </figure>
+
+            <figure class="show-scan">
+                <a href="../assets/scans/11.28.26%20flyeralt3.jpg"
+                   target="_blank" rel="noopener">
+                    <img
+                        src="../assets/scans/11.28.26%20flyeralt3.jpg"
+                        alt="Dead Format 004 alternate flyer">
+                </a>
+                <figcaption>Alternate flyer III</figcaption>
+            </figure>
+
+            <figure class="show-scan">
+                <a href="../assets/scans/11.28.26%20flyeralt4.jpg"
+                   target="_blank" rel="noopener">
+                    <img
+                        src="../assets/scans/11.28.26%20flyeralt4.jpg"
+                        alt="Dead Format 004 alternate flyer">
+                </a>
+                <figcaption>Alternate flyer IV</figcaption>
+            </figure>
+
+            <figure class="show-scan zine-scan">
+                <a href="../assets/scans/11.28.26%20zine.jpg"
+                   target="_blank" rel="noopener">
+                    <img
+                        src="../assets/scans/11.28.26%20zine.jpg"
+                        alt="Dead Format 004 printed zine">
+                </a>
+                <figcaption>Printed matter / Zine</figcaption>
+            </figure>
+
+        </div>
+
+    </section>
+
+    <p class="back-link">
+        <a href="../dead_format.html">← Dead Format Shows</a>
+    </p>
+
+    <footer class="archive-stamp arch-accent">
+        <p>
+            TEANF ARCHIVE<br>
+            2021–PRESENT
+        </p>
+    </footer>
+
+</main>
+</body>
+</html>
